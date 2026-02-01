@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: decom-scout
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: decom-scout
+  template:
+    metadata:
+      labels:
+        app: decom-scout
+    spec:
+      containers:
+        - name: decom-scout
+          image: decom-scout:3
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: decom-scout
+spec:
+  selector:
+    app: decom-scout
+  ports:
+    - port: 8000
+      targetPort: 8000

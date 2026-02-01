@@ -1,0 +1,21 @@
+app_id,name,owner_unit,capability,lifecycle_status,tech_stack,eol_date,interfaces_count,data_class,annual_cost,criticality
+A-001,Citizen Portal,Digital Services,Portal,Active,Java 11,2027-06-30,12,PII,420000,High
+A-002,Legacy Intranet,Internal IT,Intranet,Active,SharePoint 2013,2025-03-31,4,None,120000,Medium
+A-003,Case Management,Digital Services,Case Mgmt,Active,.NET 6,2028-12-31,18,PII,650000,High
+A-004,Reporting Tool Old,Controlling,Reporting,Active,Python 3.8,2024-10-01,6,None,80000,Low
+A-005,Reporting Tool New,Controlling,Reporting,Active,PowerBI,2030-01-01,8,None,140000,Medium
+A-006,HR Core,HR,HR,Active,SAP HCM,2026-09-30,10,PII,500000,High
+A-007,Document Archive,Records Mgmt,Archive,Active,Oracle 12c,2024-12-31,7,PII,210000,Medium
+A-008,Email Gateway,Internal IT,Messaging,Active,Postfix,2032-01-01,3,None,30000,High
+A-009,Appointment Booking,Digital Services,Appointments,Active,Node 18,2029-06-30,9,PII,180000,Medium
+A-010,Old Appointment Tool,Digital Services,Appointments,Active,PHP 7.4,2023-11-30,2,PII,60000,Low
+A-011,Finance Interface Hub,Integration Team,Integration,Active,Java 8,2022-12-31,22,None,260000,Medium
+A-012,Vendor Risk Tool,Security,Security,Active,SaaS,2030-01-01,1,None,90000,High
+A-013,Legacy File Share,Internal IT,File Services,Active,Windows 2012,2023-10-10,5,None,110000,Low
+A-014,Asset Inventory,Internal IT,ITSM,Active,ServiceNow,2030-01-01,6,None,200000,Medium
+A-015,Old Web CMS,Communications,CMS,Active,Drupal 7,2024-01-05,4,None,70000,Low
+A-016,New Web CMS,Communications,CMS,Active,Drupal 10,2032-01-01,6,None,160000,Medium
+A-017,Data Export Tool,Integration Team,Integration,Active,Python 3.10,2029-01-01,11,None,90000,Low
+A-018,Legacy Identity,Internal IT,Identity,Active,OpenLDAP,2025-07-01,8,PII,100000,Medium
+A-019,New Identity,Internal IT,Identity,Active,Keycloak,2031-01-01,9,PII,220000,High
+A-020,Old Ticket System,Internal IT,ITSM,Active,Jira Server,2024-02-15,5,None,95000,Low

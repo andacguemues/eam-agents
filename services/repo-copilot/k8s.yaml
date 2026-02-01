@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: repo-copilot
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: repo-copilot
+  template:
+    metadata:
+      labels:
+        app: repo-copilot
+    spec:
+      containers:
+        - name: repo-copilot
+          image: repo-copilot:3
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: repo-copilot
+spec:
+  selector:
+    app: repo-copilot
+  ports:
+    - port: 8000
+      targetPort: 8000

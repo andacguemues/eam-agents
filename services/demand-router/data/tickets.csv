@@ -1,0 +1,19 @@
+ticket_id,title,description,label,target_team
+T-001,New citizen portal,Build a new web portal for citizen services,New Application,Digital Services
+T-002,Add login via BundID,Integrate BundID SSO into existing portal,Change Existing,Digital Services
+T-003,Interface to HR system,Need API interface to HR data for reporting,Interface/Data,Integration Team
+T-004,GDPR data retention,Clarify retention rules and implement deletion,Security/Compliance,Security
+T-005,Decommission legacy intranet,Shut down old intranet and migrate content,Decommission Request,EAM
+T-006,Question: who owns app X,Need owner and lifecycle status of App X,General Question,EAM
+T-007,New mobile app for appointments,Create new mobile app for appointment booking,New Application,Digital Services
+T-008,Change form workflow,Update workflow of existing online form,Change Existing,Digital Services
+T-009,Data export to finance,Provide data export from case system to finance,Interface/Data,Integration Team
+T-010,Encrypt database backups,Need encryption and key management for backups,Security/Compliance,Security
+T-011,Remove duplicate application,Identify redundant app and plan shutdown,Decommission Request,EAM
+T-012,General: architecture standards,Where to find architecture principles and standards?,General Question,EAM
+T-013,New internal dashboard,Create dashboard for management KPIs,New Application,Digital Services
+T-014,Extend API endpoint,Add fields to existing API endpoint,Change Existing,Integration Team
+T-015,Data quality issue in interface,Fix mapping problems in integration layer,Interface/Data,Integration Team
+T-016,Security review for vendor,Need security assessment for new vendor tool,Security/Compliance,Security
+T-017,Sunset old reporting tool,Plan shutdown of old reporting solution,Decommission Request,EAM
+T-018,Question: system landscape,Need overview of application landscape in unit A,General Question,EAM

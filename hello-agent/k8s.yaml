@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello-agent
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hello-agent
+  template:
+    metadata:
+      labels:
+        app: hello-agent
+    spec:
+      containers:
+        - name: hello-agent
+          image: hello-agent:1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello-agent
+spec:
+  selector:
+    app: hello-agent
+  ports:
+    - port: 8000
+      targetPort: 8000
